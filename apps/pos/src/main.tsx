@@ -1,6 +1,6 @@
 // Entry point for the GTPOS web application.
 // Sets up global providers: AbilityContext (for permissions), React Query, and React Router.
-// Dynamically chooses BrowserRouter or HashRouter based on VITE_MODE environment variable.
+// Dynamically chooses BrowserRouter or HashRouter based on VITE_MODE environment variables.
 
 import {
   AbilityContext,
